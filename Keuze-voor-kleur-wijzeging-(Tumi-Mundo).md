@@ -3,7 +3,8 @@
 ## Wat is AA (Double A) en AAA (Triple A)?
 ![image](https://github.com/user-attachments/assets/6ac8748b-05f7-499b-bd4f-a92246b53fce)
 In het kort: De A staat voor hoe toegangkelijk een site is. Je wil eigenlijk altijd streven naar een AA site. Omdat Tumi Mundo gefocussed is op het twee talig opvoeden, zou dit dus voor iedereen toegangkelijk moeten zijn. Elk ouder moet de site kunnen gebruiken om deze te navigeren naar de verhaaltjes. 
-
+## Wat doet CCA (Colour Contrast Analyser)
+CCA is een tool dat verteld of het contrast tussen tekst een achtergrond goed genoeg is om voor iedereen te kunnen lezen, onderin vertelt hij aan de hand van de A11Y richtlijnen of deze dus AA / AAA of niet geschikt is.
 ## Wat mij opviel tijdens het gebruik van het nieuwe kleuren gebruik
 Bij geen van de tekst op achtergrond kleur themas past het en is het contrast te laag om te kunnen lezen. Een aantal voorbeelden:
 * ![image](https://github.com/user-attachments/assets/d9bf4f0a-855d-4b1d-9015-ea8c45821068)] ![image](https://github.com/user-attachments/assets/ab673888-a3c5-4867-8a2c-eb1c135e0960)
