@@ -17,10 +17,19 @@ Eigenlijk bij geen van de thema colors past de tekst. Hiervoor is het contrast t
 Er was maar 1 die de test door kwam:
 ![image](https://github.com/user-attachments/assets/e93382a6-a5d3-448e-a1e6-58478b209c55)
 
+
+Dit zou (naast de kleuren die ik aanbied), nog kunnen. Alleen dan lijkt het me te veel lijkend op de test features, wat in het figma design niet voorkomt. Juist alle verschillende kleuren zorgt voor onderschijd tussen de paginas.
+
 ![image](https://github.com/user-attachments/assets/604737a1-d7e2-440e-820b-4a8984893d30)
 ![image](https://github.com/user-attachments/assets/dd92e1b4-b5d7-470e-83c3-b791223b72b9)
 
-Dit zou (naast de kleuren die ik aanbied), nog kunnen. Alleen dan lijkt het me te veel lijkend op de test features, wat in het figma design niet voorkomt. Juist alle verschillende kleuren zorgt voor onderschijd tussen de paginas.
+Zelf had ik ook nog kleuren vernieuwd, en was benieuwd naar jullie input hierover:
+<img width="1241" alt="image" src="https://github.com/user-attachments/assets/da7e87bd-18bd-40f8-8532-547c00d878cb">
+<img width="1247" alt="image" src="https://github.com/user-attachments/assets/17c57fb7-0b26-4255-a678-c10bac0cfea2">
+<img width="1247" alt="image" src="https://github.com/user-attachments/assets/af53be78-ff81-43ba-baf2-4729f3b760f1">
+
+## Waarom koos ik voor deze kleuren?
+In de [oude Test](https://github.com/Lutrian1/all-human-accessible-website/issues/14) bleek dat de kleuren niet de analyser door kwamen dus had ik die aangepast. 
 
 ## Vraag
 Nou is mijn vraag aan jullie? Het thema behouden met de paarse kleuren, of de test kleuren overnemen?
