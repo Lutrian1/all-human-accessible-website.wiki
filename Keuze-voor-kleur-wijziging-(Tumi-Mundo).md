@@ -22,6 +22,7 @@ Er was maar 1 die de test door kwam:
 
 Dit zou (naast de kleuren die ik aanbied), nog kunnen. Alleen dan lijkt het me te veel lijkend op de test features, wat in het figma design niet voorkomt. Juist alle verschillende kleuren zorgt voor onderschijd tussen de paginas.
 
+## Vraag
 Nou is mijn vraag aan jullie? Het thema behouden met de paarse kleuren, of de test kleuren overnemen?
 
 
